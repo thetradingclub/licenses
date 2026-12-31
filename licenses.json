@@ -44,7 +44,7 @@
       "key": "RIC-FUNDEDNEXT-3",
       "account": 14458640,
       "name": "Riccardo Dallapè",
-      "active": true,
+      "active": false,
       "created": "2026-08-04",
       "expiry": "2026-12-31"
     },
